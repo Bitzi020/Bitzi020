@@ -12,7 +12,7 @@
 
 ###
 
-<h2 data-importer="text" align="center">hey there 👋 exchange is a strong way to learn !</h2>
+<h2 data-importer="text" align="center">hey there 👋 exchange is a strong way to learn!</h2>
 
 ###
 
